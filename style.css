@@ -1,0 +1,36 @@
+/* 整個網頁的基礎設定 */
+body {
+  text-align: center;
+  background-color: #eee;
+  font-family: sans-serif;
+  padding-top: 100px;
+  transition: background-color 0.5s; /* 讓背景顏色的切換有 0.5 秒的漸變動畫 */
+}
+
+/* 統一設定所有按鈕的長相 */
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 10px; /* 讓按鈕之間有點距離 */
+}
+
+/* 針對開燈按鈕的專屬設定 */
+#onButton {
+  background-color: #555;
+  color: white;
+}
+
+/* 針對關燈按鈕的專屬設定 */
+#offButton {
+  background-color: #333;
+  color: white;
+  display: none; /* 一開始房子是暗的，所以先隱藏關燈按鈕 */
+}
+
+/* 文字的預設顏色 */
+#myText {
+  color: #333;
+}
